@@ -1,73 +1,124 @@
 
-# Hi, I'm Vasco Rodrigues 👋
+<div align="center">
 
-### Junior Full Stack Developer | Portugal
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,100:10b981&height=220&section=header&text=Vasco%20Rodrigues&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=Junior%20Full%20Stack%20Developer&descAlignY=55&descSize=20"/>
 
-I'm a Full Stack Developer with a background in Web and Mobile Development (CTeSP — ESTG, Polytechnic of Porto).
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Building+Modern+Web+Applications;Passionate+About+Technology;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+</a>
 
-I'm passionate about building modern web applications, exploring new technologies and continuously improving my technical skills.
+<br/>
 
-Currently looking for my first professional opportunity as a Software Developer, where I can contribute, learn and grow alongside an experienced team.
+<a href="https://www.linkedin.com/in/vasco-rodrigues-521b983aa/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:rvasco341@gmail.com">
+  <img src="https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-## 💻 Tech Stack
-
-### Languages
-
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### Databases & Cloud
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-## 💼 Experience
-
-During my curricular internship at Fashable, I contributed to real-world AI-powered applications, working with modern frontend and backend technologies.
-
-- AI-powered image generation and editing.
-- Full-stack web application development.
-- REST API development and integration.
-- Cloud services and third-party integrations.
-- Git version control and collaborative development.
-
-## 🎯 Currently focused on
-
-- Building full-stack applications.
-- Improving software architecture and clean code practices.
-- Exploring AI integration in software development.
-- Developing personal projects and expanding my portfolio.
-
-## 📫 Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vasco-rodrigues-521b983aa/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rvasco341@gmail.com)
+</div>
 
 ---
 
-*Always learning, always building.*
+## About Me
+
+I'm a Junior Full Stack Developer based in Portugal, with a Higher Professional Technical Course (CTeSP) in Web and Mobile Development from ESTG — Polytechnic of Porto.
+
+I have hands-on experience developing modern web applications, REST APIs and AI-powered solutions through curricular internships and personal projects.
+
+- Based in Porto, Portugal.
+- Passionate about software development and technology.
+- Focused on building scalable and user-friendly applications.
+- Continuously improving my technical skills.
+- Currently looking for my first professional opportunity.
+
+---
+
+## Technologies & Tools
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=js,ts,py,kotlin,swift,lua&theme=dark"/>
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark"/>
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/>
+
+### Databases & Cloud
+
+<img src="https://skillicons.dev/icons?i=mongodb,azure&theme=dark"/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
+
+</div>
+
+---
+
+## Experience
+
+### Fashable — Full Stack Development Intern
+
+Contributed to the development of AI-powered web applications during my curricular internship.
+
+- Developed frontend features using React, Next.js and TypeScript.
+- Worked with Python, FastAPI and REST APIs.
+- Integrated AI-powered image generation and editing.
+- Worked with Microsoft Azure cloud services.
+- Integrated third-party APIs and payment solutions.
+- Collaborated with experienced developers using Git and code reviews.
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=VascoRodrigues28&show_icons=true&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=c9d1d9"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VascoRodrigues28&layout=compact&hide_border=true&bg_color=0d1117&title_color=10b981&text_color=c9d1d9"/>
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=VascoRodrigues28&theme=github-dark-blue&hide_border=true&background=0D1117&ring=10B981&fire=10B981&currStreakLabel=10B981"/>
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VascoRodrigues28&bg_color=0d1117&color=10b981&line=10b981&point=ffffff&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+## Currently Learning
+
+- Full Stack Development
+- Software Architecture & Clean Code
+- Artificial Intelligence Integration
+- Cloud Computing
+- Software Testing
+
+---
+
+<div align="center">
+
+### Let's build something great together.
+
+**Always learning, always building.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,100:10b981&height=120&section=footer"/>
+
+</div>
