@@ -1,130 +1,73 @@
-### Olá, sou o Vasco 👋
 
-Fullstack Developer júnior, formado em Desenvolvimento Web e Dispositivos Móveis (CTeSP, ESTG/IPP). Gosto de aprender fazendo e de construir projetos completos, do frontend ao backend.
+# Hi, I'm Vasco Rodrigues 👋
 
-**Em produção, na Fashable**, trabalhei em dois projetos reais:
-- Módulo de geração/edição de imagem com IA (geração por texto, edição com máscara)
-- Funcionalidade de catalogação e venda de vestuário com distribuição automática para redes sociais e checkout via Stripe
+### Junior Full Stack Developer | Portugal
 
-#### 🛠️ Stack
-`JavaScript` `TypeScript` `Python` `Kotlin` `Swift` `Lua` · `React` `Next.js` `Tailwind CSS` `UIKit` · `FastAPI` `Node.js` `Express` · `MongoDB` `Cosmos DB` `Core Data` · `Microsoft Azure` · `Git`
+I'm a Full Stack Developer with a background in Web and Mobile Development (CTeSP — ESTG, Polytechnic of Porto).
 
-#### 📌 Projetos em destaque
-- **SmartLibrary Hub**: plataforma full-stack de gestão de biblioteca (Node.js, Express, MongoDB, React 18), com autenticação JWT, controlo de acessos por perfil, gestão de empréstimos, multas e reservas de espaços.
-- **AdotaPet**: app iOS de adoção de animais (Swift, UIKit, Core Data), com mapa interativo, gamificação e integrações nativas (SMS, Contactos, chamadas).
-- **ClimaApp**: app Android de monitorização meteorológica (Kotlin, Jetpack Compose, arquitetura MVVM, API Open-Meteo).
-- **Fifty Bird**: jogo 2D em Lua com LÖVE (Love2D), inspirado no Flappy Bird, com vários níveis de dificuldade e personalização de nível. Projeto da Prova de Aptidão Profissional (PAP).
+I'm passionate about building modern web applications, exploring new technologies and continuously improving my technical skills.
 
-#### 📫 Contacto
-[LinkedIn](https://www.linkedin.com/in/vasco-rodrigues-521b983aa) · rvasco341@gmail.com
+Currently looking for my first professional opportunity as a Software Developer, where I can contribute, learn and grow alongside an experienced team.
 
-# SmartLibrary Hub
+## 💻 Tech Stack
 
-Plataforma full-stack de gestão de biblioteca, desenvolvida no âmbito da unidade curricular de Programação para a Web.
+### Languages
 
-## ✨ Funcionalidades
-- Autenticação e autorização com JWT
-- Controlo de acessos por perfil (RBAC): administrador, funcionário, utilizador
-- Gestão de empréstimos e devoluções de livros
-- Cálculo e gestão de multas por atraso
-- Reserva de espaços (salas de estudo)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 
-## 🛠️ Stack técnica
-- **Frontend:** React 18
-- **Backend:** Node.js, Express
-- **Base de dados:** MongoDB
-- **Autenticação:** JWT
+### Frontend
 
-## 📚 Contexto académico
-Projeto desenvolvido para a unidade curricular de Programação para a Web, no CTeSP de Programação para Web e Dispositivos Móveis (ESTG/IPP).
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-# ClimaApp
+### Backend
 
-Aplicação Android de monitorização meteorológica, desenvolvida no âmbito da unidade curricular de Programação para Dispositivos Móveis 1.
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-## ✨ Funcionalidades
-- Consulta de condições meteorológicas atuais e previsão
-- Interface construída com Jetpack Compose
-- Persistência local de preferências e última localização consultada
+### Databases & Cloud
 
-## 🛠️ Stack técnica
-- **Linguagem:** Kotlin
-- **UI:** Jetpack Compose
-- **Arquitetura:** MVVM
-- **API externa:** Open-Meteo
-- **Persistência local:** SharedPreferences + Gson
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
-## 📚 Contexto académico
-Projeto desenvolvido para a unidade curricular de Programação para Dispositivos Móveis 1, no CTeSP de Programação para Web e Dispositivos Móveis (ESTG/IPP).
+### Tools
 
-# AdotaPet
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-Aplicação iOS de adoção de animais de estimação, desenvolvida na unidade curricular de Programação para Dispositivos Móveis II.
+## 💼 Experience
 
-## ✨ Funcionalidades
-- Listagem de animais disponíveis para adoção, com filtros por categoria (Cães, Gatos, Todos) e pesquisa por nome
-- Ficha de detalhe completa de cada animal, com fotos, descrição e características
-- Sistema de favoritos, persistido localmente com Core Data
-- Mapa interativo com localização dos animais e filtros por raio de distância (5km, 10km, 50km), usando CoreLocation e MapKit
-- Sistema de gamificação com conquistas desbloqueadas por marcos de utilização
-- Integração nativa com iOS: envio de SMS pré-preenchido, chamadas telefónicas e gravação de contacto do abrigo na agenda
-- Notificações locais diárias a sugerir um animal para adoção
-- Definições configuráveis: tema claro/escuro, hora da notificação e número de animais por página
+During my curricular internship at Fashable, I contributed to real-world AI-powered applications, working with modern frontend and backend technologies.
 
-## 🛠️ Stack técnica
-- **Linguagem:** Swift 5.0+
-- **Interface:** UIKit (ViewCode e Auto Layout, sem Storyboards)
-- **Persistência:** Core Data
-- **Localização:** CoreLocation, MapKit
-- **Integração de sistema:** UserNotifications, MessageUI, Contacts
-- **Arquitetura:** MVC (Model-View-Controller)
+- AI-powered image generation and editing.
+- Full-stack web application development.
+- REST API development and integration.
+- Cloud services and third-party integrations.
+- Git version control and collaborative development.
 
-## 📸 Screenshots
+## 🎯 Currently focused on
 
-| Ecrã Principal | Detalhe do Animal |
-|---|---|
-| ![Ecrã Principal](screenshots/adotapet-home.jpg) | ![Detalhe do Animal](screenshots/adotapet-detail.jpg) |
+- Building full-stack applications.
+- Improving software architecture and clean code practices.
+- Exploring AI integration in software development.
+- Developing personal projects and expanding my portfolio.
 
-| Mapa | Favoritos |
-|---|---|
-| ![Mapa](screenshots/adotapet-map.jpg) | ![Favoritos](screenshots/adotapet-favorites.jpg) |
+## 📫 Let's connect
 
-| Definições |
-|---|
-| ![Definições](screenshots/adotapet-settings.png) |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vasco-rodrigues-521b983aa/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rvasco341@gmail.com)
 
-## 📚 Contexto académico
-Projeto desenvolvido para a unidade curricular de Programação para Dispositivos Móveis II, no CTeSP de Programação para Web e Dispositivos Móveis (ESTG/IPP).
+---
 
-# Fifty Bird
-
-Jogo 2D em Lua inspirado no Flappy Bird, desenvolvido como Prova de Aptidão Profissional (PAP) do Curso Profissional de Programador Informático.
-
-## ✨ Funcionalidades
-- Jogabilidade 2D estilo "flappy", com física simples de gravidade e salto
-- Seleção de níveis: clássicos, diferenciados e nível original
-- Dificuldade personalizada, com ajuste de velocidade e espaçamento dos obstáculos
-- Menu de pausa com acesso a controlos, seleção de nível e saída
-- Contagem de pontuação em tempo real
-
-## 🛠️ Stack técnica
-- **Linguagem:** Lua
-- **Framework:** LÖVE (Love2D)
-
-## 📸 Screenshots
-
-| Menu principal | Seleção de níveis |
-|---|---|
-| ![Menu principal](screenshots/fifty-bird-menu-1.png) | ![Seleção de níveis](screenshots/fifty-bird-niveis.png) |
-
-| Dificuldade personalizada | Pausa |
-|---|---|
-| ![Dificuldade personalizada](screenshots/fifty-bird-dificuldade.png) | ![Pausa](screenshots/fifty-bird-pausa.png) |
-
-| Gameplay |
-|---|
-| ![Gameplay 1](screenshots/fifty-bird-gameplay-1.png) |
-| ![Gameplay 2](screenshots/fifty-bird-gameplay-2.png) |
-
-## 📚 Contexto académico
-Projeto desenvolvido como Prova de Aptidão Profissional (PAP), no Curso Profissional de Programador Informático.
+*Always learning, always building.*
